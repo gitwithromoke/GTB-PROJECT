@@ -1,0 +1,472 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+    overflow-x: hidden;
+    font-family: "Poppins", sans-serif;
+}
+
+ /* header */
+header{
+    background-color:#FDF6F2;
+    width: 100%;
+    height: 150px;
+    margin: auto;
+    padding: 20px;
+    
+    
+}
+.wrapper{
+    width: 80%;
+    margin: auto;
+}
+
+.wrapper h5{
+    margin-bottom: 15px;
+    font-size: 1.2em;
+    padding-left: 10px;
+    color: rgb(224, 82, 31);
+}
+.wrapper p{
+    color:rgb(92, 87, 87);
+    font-size: 1em;
+    line-height: 1.5;
+    padding-left: 10px;
+    
+}
+.wrapper-line{
+    height: 1px;
+    /* background-color:red;  */
+    width: 100%;
+
+}
+@media(max-width:768px){
+    .nav-link{
+        display: none;
+        width: 100%;
+        /* margin: auto; */
+        border: 2px solid black;
+    }
+    .locate-item{
+        border: 2px solid black;
+
+    }
+    .menu-list{
+        display: none;
+        
+    }
+    .right-side{
+        border: 2px solid green;
+        display: flex;
+    }
+}
+
+
+ /* nav */
+ .nav-link{
+    width: 80%;
+    padding-left: 150px;
+    background-color:#DD4F05;
+   
+}
+.right-side{
+    display: flex;
+    justify-content: space-around;
+}
+.menu-list button{
+    padding: 3px 15px;
+    border-radius: 50px;
+    border:  none;
+}
+.menu-list{
+    display: flex;
+    gap: 2em;
+    padding: 15px;
+}
+.menu-list li a{
+    color: white;
+    font-size: 0.8em;
+}
+.Locate-item{
+    position: relative;
+   
+}
+.Locate-dropdown li{
+    padding:4px;
+}
+.Locate-dropdown{
+    width: 170px;
+    padding: 10px;
+    border: 1px solid green;
+    position: absolute;
+    z-index: 999;
+    background-color:white;
+    border: none;
+    visibility: hidden;
+   
+}
+.locate-item:hover .Locate-dropdown{
+    visibility: visible;
+}
+.Locate-dropdown li:hover{
+    background-color: #ccc9c9;
+}
+
+ /* hero-sect1 */
+.background{
+    position: relative;
+    height: 80vh;
+    width: 100%;
+    background-image: url('./images/bob.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 100px;
+} 
+.bt h1{
+    width: 500px;
+    height: 300px;
+    font-size: 2.5em;
+    font-weight: 400;
+    align-items: center;
+    padding: 30px;
+    border: none;
+    padding-left: 150px;
+    color: red;
+}
+.bt  button{
+    background-color: #fb651e;
+    padding: 20px 60px;
+    border-radius: 2px;
+    left: 150px;
+    border: none;
+    position: absolute;
+    
+}
+.bt button a{
+    color: white;
+    
+}
+@media(max-width:768px){
+    .bt h1{
+        padding-left: 50px;
+        margin-bottom: 0px;
+    }
+    .bt button{
+        left:60px;
+        
+    }
+}
+
+
+/* hero-sect2*/
+.hero-sect2{
+    background-color:#F7F8F8;
+    
+}
+.hero-sect2 h1{
+    text-align: center;
+    justify-content: center;
+    font-size: 1.8em;
+    padding-top: 100px;
+    color: #273636;
+}
+.hero-sect2 p{
+    width: 40%;
+    text-align: center;
+    color: #636868;
+    margin-bottom: 150px;
+    gap: 1em;
+    margin: auto;
+}
+.card-wrapper{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    padding: 50px;
+    
+
+}
+.card h3{
+    text-align:left;
+    font-size: 1.2em;
+    font-weight: 500;
+    margin-bottom:10px;
+    color: #212b2b;
+}
+.card p{
+    text-align: left;
+    margin-left: 5px;
+    margin-bottom: 10px;
+    font-size: 0.8em;
+}
+@media(max-width:457px){
+    .hero-sect2{
+        margin-top: -100px;
+    }
+    .hero-sect2 h1{
+        font-size: 1.5;
+    }
+    .card-wrapper{
+        display: grid;
+        /* overflow-x: auto; */
+        /* background-color: red; */
+    }
+    .card-wrappers{
+        display: grid;
+        overflow-x: auto;
+    }
+    
+}
+
+@media(max-width:457px){
+    .initiate{
+        display: none;
+    }
+    
+}
+    .initiate{
+        display: none;
+    }
+.card-wrappers{
+    width: 90%;
+    margin: auto;
+    gap: 1em;
+    align-items: center;
+    padding: 10px;
+    padding-left: 70px;
+    margin-bottom: 20px;
+   
+}
+.card h3{
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #212b2b;
+}
+.card p{
+    text-align: left;
+    width: 250px;
+    margin-left: 5px;
+    font-size: 0.9em;
+    
+}
+.card a{
+    color:red;
+}
+.card a:hover{
+    background-color: blue;
+   
+    
+}
+.initiate{
+    padding-left: 150px;
+    padding-top: 30px;
+    font-weight: 200;
+}
+/*hero-sect3    */
+.hero-sect3{
+    display: flex;
+    gap: 1em;
+    width: 100%;
+    padding: 25px;
+    padding-left: 120px;
+    margin-bottom:90px;
+    height: 20vh; 
+    justify-content: space-around;
+    background-color: #FEFEFE
+}
+.about button{
+    padding:10px 10px;
+    border-radius: 50%; 
+    border: none;
+}
+.about button:hover{
+    background-color: rgb(255, 136, 0)
+}
+.about h2{
+    font-size: 0.9em;
+}
+@media(max-width:457px){
+    .hero-sect3{
+        display: none;
+    }
+}
+
+/* footer */
+.accordion-wrap {
+  max-width: 400px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  display: none;
+}
+
+.accordion-item {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.accordion-item:last-child {
+  border-bottom: none;
+}
+
+.accordion-item input[type="checkbox"] {
+  display: none;
+}
+
+.accordion-item label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  cursor: pointer;
+  background: #f2f2f2;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.accordion-item label:hover {
+  background: #e8e8e8;
+}
+
+.accordion-item label::after {
+  content: '▼';
+  font-size: 14px;
+  transition: transform 0.3s ease;
+}
+
+.accordion-item input[type="checkbox"]:checked + label::after {
+  transform: rotate(-180deg);
+}
+
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  background: #fff;
+  transition: max-height 0.3s ease;
+  padding: 0 16px;
+}
+
+.accordion-item input[type="checkbox"]:checked ~ .accordion-content {
+  max-height: 600px;
+  padding: 12px 16px;
+}
+
+.accordion-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.accordion-content li {
+  margin: 8px 0;
+}
+
+.accordion-content a {
+  color: #555;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.accordion-content a:hover {
+  text-decoration: underline;
+}
+
+
+/* footer2 */
+.accordion-logo-wrap {
+  max-width: 800px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+}
+
+.accordion-item {
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.accordion-item input[type="checkbox"] {
+  display: none;
+}
+
+.accordion-label-image {
+  display: block;
+  cursor: pointer;
+  text-align: center;
+  background: #f8f8f8;
+  padding: 10px;
+  transition: background 0.3s ease;
+}
+
+.accordion-label-image:hover {
+  background: #eaeaea;
+}
+
+.accordion-label-image img {
+  width: 100%;
+  max-width: 200px;
+}
+
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  background: #fff;
+  padding: 0 16px;
+}
+
+.accordion-item input[type="checkbox"]:checked ~ .accordion-content {
+  max-height: 500px;
+  padding: 12px 16px;
+}
+
+.phone-numbers a {
+  text-decoration: none;
+  color: #333;
+  display: block;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.phone-numbers a:hover {
+  text-decoration: underline;
+}
+.phone-number1 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* adds spacing between each number */
+}
+
+.phone-number1 a {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.phone-number1 a p {
+  margin: 0;
+}
+
+
+@media(max-width: 953px){
+    footer{
+        display: none;
+    }
+    .accordion-wrap{
+        display: block;
+        max-width: 800px;
+    }
+    .hero-sec3{
+        display: none;
+    }
+}
